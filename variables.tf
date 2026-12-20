@@ -6,6 +6,6 @@ variable "ami_ecs" {
   default = "ami-ec33cc96"
 }
 
-variable "count" {
+variable "service_count" {
   default = 5
 }
